@@ -5,8 +5,8 @@
 > **Synthetic demo data. Not Breltz actuals.**
 > The only real figures in this project come from the discovery call transcript, and they are tagged with their timestamps. Everything at campaign, creative, colour or ticket level is generated and tagged *Illustrative*. Nothing here is a finding about Breltz's real performance.
  
-**Live demo:** `<add your Lovable published URL here>`
-**Repository:** `<add your GitHub URL here>`
+**Live demo:** `https://verity-ten-self.vercel.app/`
+**Repository:** `https://github.com/bhoomika1714/Verity`
  
 ---
  
